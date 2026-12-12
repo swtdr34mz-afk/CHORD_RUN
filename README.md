@@ -75,3 +75,31 @@ GPL-3.0-only (see `LICENSE`), as Blop / OSR-1 it is based on. The grand piano's 
 FM-1's resource region; `tools/make_piano.py` makes them) are the Salamander Grand Piano V3 by Alexander Holm, CC-BY 3.0. fm1-base and felucca-bsp stay under MPL-2.0. The
 installable package carries three files of JieLi's AC79 SDK (Apache-2.0). Every borrowed part is listed in
 `CREDITS.md`.
+
+## v2.8.0: MIDI CC
+
+<!-- no-announce -->
+Every knob from MIDI CC: each page's K1-K4 in the pages' order from CC 20 (MAIN 20-23 ... ARP 56-59),
+0..127 over the knob's range - the scheme all swtdr34mz FM-1 firmwares share. PROGRAM CHANGE picks the set (song).
+(Thanks eighthblackbird for the wish!)
+
+
+## MIDI CC
+
+Every knob from MIDI CC (any channel), the same scheme in every swtdr34mz FM-1 firmware: each page's K1-K4, the
+pages in their order, from CC 20 up; 0..127 spread over the knob's range.
+
+| page | K1 | K2 | K3 | K4 |
+|---|---|---|---|---|
+| MAIN | 20 | 21 | 22 | 23 |
+| FX | 24 | 25 | 26 | 27 |
+| CHORDS | 28 | 29 | 30 | 31 |
+| GROOVE | 32 | 33 | 34 | 35 |
+| BASS | 36 | 37 | 38 | 39 |
+| MELODY | 40 | 41 | 42 | 43 |
+| DRUMS | 44 | 45 | 46 | 47 |
+| MELODY 2 | 48 | 49 | 50 | 51 |
+| CHORDS 2 | 52 | 53 | 54 | 55 |
+| ARP | 56 | 57 | 58 | 59 |
+
+**PROGRAM CHANGE** 0..n picks the set (song) (1 = the second, and so on).
